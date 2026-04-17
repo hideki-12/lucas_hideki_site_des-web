@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ômega ruby team</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f0f8ff;
+}
+
+.container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 150px;
+    height: 150px;
+    background-color: #e0f7fa;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+    overflow: hidden;
+    display: block;
+    transition: 0.2s;
+    object-fit: cover;
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card p {
+    margin: 5px;
+    font-weight: bold;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+}
+
+.popup:target {
+    display: block;
+}
+
+.popup-content {
+    background: white;
+    width: 300px;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.close {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: #4dd0e1;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>My team in Omega Ruby</h2>
+
+    <div class="grid">
+
+        <a href="#blaziken" class="card">
+            <img src="Pokemans_257.webp">
+            <p>Blaziken</p>
+        </a>
+
+        <a href="#gardevoir" class="card">
+            <img src="78f86642d278cdd.webp">
+            <p>Gardevoir</p>
+        </a>
+
+        <a href="#walrein" class="card">
+            <img src="Pokemans_365.webp">
+            <p>Walrein</p>
+        </a>
+
+        <a href="#manectric" class="card">
+            <img src="09a8dd61314e7be.png">
+            <p>Manectric</p>
+        </a>
+
+        <a href="#flygon" class="card">
+            <img src="flygon.png">
+            <p>Flygon</p>
+        </a>
+
+        <a href="#Shiftry" class="card">
+            <img src="275.png">
+            <p>Shiftry</p>
+        </a>
+
+    </div>
+</div>
+
+
+<div id="blaziken" class="popup">
+    <div class="popup-content">
+        <h3>Blaziken</h3>
+        <p>Em batalha, Blaziken expele chamas intensas de seus pulsos e ataca os inimigos com bravura. Quanto mais forte o oponente, mais intensamente as chamas se intensificam nos pulsos deste Pokémon.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="gardevoir" class="popup">
+    <div class="popup-content">
+        <h3>Gardevoir</h3>
+        <p>Gardevoir tem a habilidade de ler o futuro. Se pressentir algum perigo iminente para seu Treinador, diz-se que este Pokémon libera toda a sua energia psicocinética.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="walrein" class="popup">
+    <div class="popup-content">
+        <h3>Walrein</h3>
+        <p>As duas presas enormes de Walrein podem quebrar blocos de gelo de até 10 toneladas com um único golpe.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="manectric" class="popup">
+    <div class="popup-content">
+        <h3>Manectric</h3>
+        <p>Manectric está constantemente descarregando eletricidade de sua juba. As faíscas às vezes provocam incêndios florestais.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="flygon" class="popup">
+    <div class="popup-content">
+        <h3>Flygon</h3>
+        <p>Flygon é apelidado de "o espírito elemental do deserto". Com o bater de suas asas levanta uma nuvem de areia, este Pokémon está sempre envolto em uma tempestade de areia enquanto voa.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="Shiftry" class="popup">
+    <div class="popup-content">
+        <h3>Shiftry</h3>
+        <p>Shiftry é um Pokémon misterioso que, segundo a lenda, vive no topo de árvores gigantescas com mais de mil anos.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+</body>
+</html>
